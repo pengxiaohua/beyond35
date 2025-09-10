@@ -1,0 +1,130 @@
+// Prisma schema for beyond35-server
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum UserRole {
+  USER
+  HR
+  ADMIN
+}
+
+enum Education {
+  UNKNOWN
+  ASSOCIATE
+  BACHELOR
+  MASTER
+  PHD
+}
+
+enum AgeRange {
+  AGE_22_30
+  AGE_31_35
+  AGE_35_PLUS
+}
+
+enum JobStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+model User {
+  id               String     @id @default(cuid())
+  createdAt        DateTime   @default(now())
+  updatedAt        DateTime   @updatedAt
+  wechatOpenId     String?    @unique
+  nickname         String?
+  avatarUrl        String?
+  education        Education?
+  ageRange         AgeRange?
+  careerDirection  String?
+  role             UserRole   @default(USER)
+  bio              String?
+  isBanned         Boolean    @default(false)
+
+  posts            Post[]
+  questions        Question[]
+  answers          Answer[]
+  jobs             Job[]      @relation("JobsByHR")
+  jobFavorites     FavoriteJob[]
+}
+
+model Post {
+  id           String    @id @default(cuid())
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+  authorId     String
+  author       User      @relation(fields: [authorId], references: [id])
+  title        String?
+  content      String
+  isAnonymous  Boolean   @default(false)
+  tags         String[]  // e.g. ["求职", "转型", "副业", "裁员", "学习提升"]
+  likesCount   Int       @default(0)
+}
+
+model Question {
+  id           String    @id @default(cuid())
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+  authorId     String
+  author       User      @relation(fields: [authorId], references: [id])
+  title        String
+  content      String
+  isAnonymous  Boolean   @default(false)
+  tags         String[]
+  answers      Answer[]
+  likesCount   Int       @default(0)
+}
+
+model Answer {
+  id           String    @id @default(cuid())
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+  questionId   String
+  question     Question  @relation(fields: [questionId], references: [id])
+  authorId     String
+  author       User      @relation(fields: [authorId], references: [id])
+  content      String
+  isAccepted   Boolean   @default(false)
+  likesCount   Int       @default(0)
+}
+
+model Job {
+  id                   String     @id @default(cuid())
+  createdAt            DateTime   @default(now())
+  updatedAt            DateTime   @updatedAt
+  hrId                 String
+  hr                   User       @relation("JobsByHR", fields: [hrId], references: [id])
+  title                String
+  company              String
+  city                 String?
+  salaryMin            Int?
+  salaryMax            Int?
+  remote               Boolean    @default(false)
+  partTime             Boolean    @default(false)
+  diplomaFriendly      Boolean    @default(false) // 专科友好
+  ageFriendly35Plus    Boolean    @default(false) // 35+ 友好
+  description          String
+  tags                 String[]
+  status               JobStatus  @default(PENDING)
+  favorites            FavoriteJob[]
+}
+
+model FavoriteJob {
+  id        String   @id @default(cuid())
+  createdAt DateTime @default(now())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id])
+  jobId     String
+  job       Job      @relation(fields: [jobId], references: [id])
+
+  @@unique([userId, jobId])
+}
+

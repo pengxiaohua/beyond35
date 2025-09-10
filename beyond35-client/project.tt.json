@@ -1,0 +1,13 @@
+{
+  "miniprogramRoot": "./",
+  "projectname": "beyond35-client",
+  "description": "35+和专科生程序员交流基地",
+  "appid": "wx676095d41c7e0d8f",
+  "setting": {
+    "urlCheck": true,
+    "es6": false,
+    "postcss": false,
+    "minified": false
+  },
+  "compileType": "miniprogram"
+}
