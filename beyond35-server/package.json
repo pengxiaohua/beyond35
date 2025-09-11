@@ -10,7 +10,8 @@
     "prisma": "prisma",
     "db:generate": "prisma generate",
     "db:push": "prisma db push",
-    "db:migrate": "prisma migrate dev"
+    "db:migrate": "prisma migrate dev",
+    "dev:ngrok": "./scripts/dev-with-ngrok.sh"
   },
   "dependencies": {
     "react": "19.1.0",
@@ -28,7 +29,13 @@
     "eslint": "^9",
     "eslint-config-next": "15.5.2",
     "@eslint/eslintrc": "^3",
-    "prisma": "^5.18.0"
+    "prisma": "^5.18.0",
+    "ngrok": "5.0.0-beta.2"
   },
+  "trustedDependencies": [
+    "ngrok",
+    "@prisma/client",
+    "prisma"
+  ],
   "packageManager": "pnpm@10.15.1+sha512.34e538c329b5553014ca8e8f4535997f96180a1d0f614339357449935350d924e22f8614682191264ec33d1462ac21561aff97f6bb18065351c162c7e8f6de67"
 }

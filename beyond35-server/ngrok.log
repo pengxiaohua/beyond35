@@ -1,0 +1,59 @@
+t=2025-09-11T14:28:49+0800 lvl=info msg="no configuration paths supplied"
+t=2025-09-11T14:28:49+0800 lvl=info msg="using configuration at default config path" path="/Users/peng/Library/Application Support/ngrok/ngrok.yml"
+t=2025-09-11T14:28:49+0800 lvl=info msg="open config file" path="/Users/peng/Library/Application Support/ngrok/ngrok.yml" err=nil
+t=2025-09-11T14:28:49+0800 lvl=info msg="starting web service" obj=web addr=127.0.0.1:4040 allow_hosts=[]
+t=2025-09-11T14:28:50+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T14:28:50+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T14:28:50+0800 lvl=info msg="started tunnel" obj=tunnels name=command_line addr=http://localhost:3002 url=https://fa491b5bf6e0.ngrok-free.app
+t=2025-09-11T15:23:05+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=311d82fa7c30 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T15:23:05+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-11T15:23:08+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T15:23:08+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T15:38:23+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=70ca8633d7a1 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T15:38:23+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-11T15:38:33+0800 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp 54.64.15.12:443: i/o timeout"
+t=2025-09-11T15:38:36+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T15:38:36+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T16:03:05+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=bce76797e654 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T16:03:05+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-11T16:03:05+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T16:03:05+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T16:33:10+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=567d2bbcbf87 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T16:33:10+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-11T16:33:19+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T16:33:19+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T16:34:52+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=fb6a0a666758 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T16:34:52+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-11T16:34:52+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T16:34:52+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T16:38:03+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=91b352ed6658 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T16:38:03+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-11T16:38:03+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T16:38:03+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T16:42:28+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=c82f8a8730ba clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T16:42:28+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-11T16:42:29+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T16:42:29+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T16:54:40+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=4f7bc8b557a5 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T16:54:40+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-11T16:54:41+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T16:54:41+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T16:56:51+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=b854b4b7e9ab clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T16:56:51+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-11T16:56:52+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T16:56:52+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T17:20:59+0800 lvl=info msg="join connections" obj=join id=c6d7ec49d040 l=[::1]:3002 r=43.224.64.246:50698
+t=2025-09-11T17:21:22+0800 lvl=info msg="join connections" obj=join id=69b98c6d0f37 l=[::1]:3002 r=43.224.64.246:50698
+t=2025-09-11T17:21:45+0800 lvl=info msg="join connections" obj=join id=72e6daf6b3e7 l=[::1]:3002 r=43.224.64.246:50698
+t=2025-09-11T17:29:50+0800 lvl=info msg="join connections" obj=join id=bdb370577fed l=[::1]:3002 r=43.224.64.246:55980
+t=2025-09-11T17:29:50+0800 lvl=info msg="join connections" obj=join id=06400b7ae72a l=[::1]:3002 r=43.224.64.246:55980
+t=2025-09-11T17:29:50+0800 lvl=info msg="join connections" obj=join id=0c53a8300932 l=[::1]:3002 r=43.224.64.246:55980
+t=2025-09-11T17:33:47+0800 lvl=info msg="join connections" obj=join id=f0b938c7a039 l=[::1]:3002 r=43.224.64.246:55980
+t=2025-09-11T17:33:47+0800 lvl=info msg="join connections" obj=join id=c9fe4cc5cddf l=[::1]:3002 r=43.224.64.246:55980
+t=2025-09-11T17:33:47+0800 lvl=info msg="join connections" obj=join id=5a5ce86e838e l=[::1]:3002 r=43.224.64.246:55980
+t=2025-09-11T17:37:33+0800 lvl=info msg="join connections" obj=join id=6fc6244dc5dc l=[::1]:3002 r=43.224.64.246:55980
+t=2025-09-11T17:37:33+0800 lvl=info msg="join connections" obj=join id=6fbec9f71eab l=[::1]:3002 r=43.224.64.246:55980
+t=2025-09-11T17:37:33+0800 lvl=info msg="join connections" obj=join id=ac8f7ed3625f l=[::1]:3002 r=43.224.64.246:55980
+t=2025-09-11T17:37:54+0800 lvl=info msg="join connections" obj=join id=88904d4904f5 l=[::1]:3002 r=43.224.64.246:55980
+t=2025-09-11T17:37:54+0800 lvl=info msg="join connections" obj=join id=84d00eef00d2 l=[::1]:3002 r=43.224.64.246:55980
+t=2025-09-11T17:37:54+0800 lvl=info msg="join connections" obj=join id=f1b1b21ac8e0 l=[::1]:3002 r=43.224.64.246:55980
