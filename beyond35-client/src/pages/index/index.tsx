@@ -1,158 +1,139 @@
-import { useState, useCallback } from 'react'
+import { useState, useCallback, useMemo } from 'react'
 import { View, Text, ScrollView } from '@tarojs/components'
-import { AtTabs, AtTabsPane, AtActivityIndicator, AtList, AtListItem } from 'taro-ui'
-import Taro, { useDidShow, usePullDownRefresh } from '@tarojs/taro'
-import { apiGet } from '../../utils/api'
+import { AtList, AtListItem, AtGrid } from 'taro-ui'
+import Taro, { usePullDownRefresh } from '@tarojs/taro'
 
-import 'taro-ui/dist/style/components/tabs.scss'
 import 'taro-ui/dist/style/components/list.scss'
-import 'taro-ui/dist/style/components/activity-indicator.scss'
+import 'taro-ui/dist/style/components/grid.scss'
 import './index.scss'
-import { isArray } from '@tarojs/shared'
+
+import home01 from '../../assets/images/home-01.png'
+import home02 from '../../assets/images/home-02.png'
+import home03 from '../../assets/images/home-03.png'
+import home04 from '../../assets/images/home-04.png'
+import home05 from '../../assets/images/home-05.png'
+import home06 from '../../assets/images/home-06.png'
 
 const tabList = [
   { title: '推荐' },
   { title: '分享' },
-  { title: '问答' },
-  { title: '招聘' }
+  { title: '招聘' },
+  { title: '问答' }
 ]
+
+const homeGrid = [
+  { image: home01, value: '经验分享' },
+  { image: home02, value: '求职指导' },
+  { image: home03, value: '技能提升' },
+  { image: home04, value: '副业机会' },
+  { image: home05, value: '转型故事' },
+  { image: home06, value: '职场答疑' }
+]
+
+const FAKE_POSTS = [
+  { title: '35岁转行前端开发，终于拿到心仪 offer！', tags: ['#前端开发', '#转行经验', '#面试技巧'] },
+  { title: '专科生如何在技术面试中脱颖而出？', tags: ['#专科学历', '#面试技巧'] },
+  { title: '副业小程序开发，月入稳定5000+', tags: ['#小程序开发', '#副业收入'] }
+]
+
+const FAKE_JOBS = [
+  { title: 'React前端开发工程师', company: '北京创新科技', city: '北京', salary: '15K-25K', tags: ['专科友好', '35+友好'] },
+  { title: 'Java后端开发（兼职）', company: '上海创新科技', city: '上海', salary: '8K-12K', tags: ['35+友好', '远程', '兼职/副业'] },
+  { title: '全栈开发工程师（远程+兼职）', company: '深圳互联', city: '远程', salary: '8K-15K', tags: ['专科友好', '远程'] }
+]
+
+const FAKE_QUESTIONS = [
+  { title: '35岁程序员如何突破职业瓶颈？', tags: ['#职业发展', '#35岁困惑'] },
+  { title: '专科学历想进大厂，需要补什么？', tags: ['#学历提升', '#大厂面试'] },
+  { title: '转行前端开发需要学习哪些技术栈？', tags: ['#前端开发', '#学习路径'] }
+]
+
+function SectionTitle (props: { text: string }) {
+  return (
+    <View className='section-title'>
+      <Text className='section-title__bar' />
+      <Text className='section-title__text'>{props.text}</Text>
+    </View>
+  )
+}
 
 function Index () {
   const [tabIndex, setTabIndex] = useState(0)
-  const [loading, setLoading] = useState(false)
-  const [posts, setPosts] = useState<any[]>([])
-  const [questions, setQuestions] = useState<any[]>([])
-  const [jobs, setJobs] = useState<any[]>([])
 
-  const loadRecommend = useCallback(async () => {
-    setLoading(true)
-    try {
-      const [postsRes, questionsRes, jobsRes] = await Promise.all([
-        apiGet<any[]>('/api/posts'),
-        apiGet<any[]>('/api/questions'),
-        apiGet<any[]>('/api/jobs', { status: 'APPROVED' })
-      ])
-      setPosts(postsRes)
-      setQuestions(questionsRes)
-      setJobs(jobsRes)
-    } finally {
-      setLoading(false)
-    }
-  }, [])
+  const posts = useMemo(() => FAKE_POSTS, [])
+  const jobs = useMemo(() => FAKE_JOBS, [])
+  const questions = useMemo(() => FAKE_QUESTIONS, [])
 
-  const loadPosts = useCallback(async () => {
-    setLoading(true)
-    try {
-      const res = await apiGet<any[]>('/api/posts')
-      setPosts(res)
-    } finally {
-      setLoading(false)
-    }
-  }, [])
-
-  const loadQuestions = useCallback(async () => {
-    setLoading(true)
-    try {
-      const res = await apiGet<any[]>('/api/questions')
-      setQuestions(res)
-    } finally {
-      setLoading(false)
-    }
-  }, [])
-
-  const loadJobs = useCallback(async () => {
-    setLoading(true)
-    try {
-      const res = await apiGet<any[]>('/api/jobs', { status: 'APPROVED' })
-      setJobs(res)
-    } finally {
-      setLoading(false)
-    }
-  }, [])
-
-  const loadByTab = useCallback(async (idx: number) => {
-    if (idx === 0) return loadRecommend()
-    if (idx === 1) return loadPosts()
-    if (idx === 2) return loadQuestions()
-    if (idx === 3) return loadJobs()
-  }, [loadRecommend, loadPosts, loadQuestions, loadJobs])
-
-  useDidShow(() => {
-    if (tabIndex === 0) {
-      loadRecommend()
-    }
+  usePullDownRefresh(() => {
+    // 假数据，无需请求；模拟 300ms 完成
+    setTimeout(() => {
+      Taro.stopPullDownRefresh()
+    }, 300)
   })
 
-  usePullDownRefresh(async () => {
-    await loadByTab(tabIndex)
-    Taro.stopPullDownRefresh()
-  })
+  const handleClick = useCallback((idx: number) => setTabIndex(idx), [])
 
-  const handleClick = useCallback(async (idx: number) => {
-    setTabIndex(idx)
-    await loadByTab(idx)
-  }, [loadByTab])
-
-  const itemTitle = (item: any, type: 'post' | 'question' | 'job') => {
-    if (type === 'job') return item.title
-    if (type === 'question') return item.title
-    return item.title || (item.content ? String(item.content).slice(0, 20) : '帖子')
-  }
-
-  const itemNote = (item: any, type: 'post' | 'question' | 'job') => {
-    if (type === 'job') return `${item.company}${item.city ? ' | ' + item.city : ''}`
-    if (type === 'question') return (item.tags || []).join(' ')
-    return (item.tags || []).join(' ')
-  }
-
-  const renderListItems = (items: any[], type: 'post' | 'question' | 'job') => {
-    console.log({items})
-    if (!items || items.length === 0 || !isArray(items)) {
-      return <Text style={{ color: '#999' }}>暂无内容</Text>
-    }
-    return (
-      <AtList>
-        {items.map((item, idx) => (
-          <AtListItem key={idx} title={itemTitle(item, type)} note={itemNote(item, type)} />
-        ))}
-      </AtList>
-    )
-  }
+  const renderListItems = (items: any[], noteBuilder?: (item: any) => string) => (
+    <AtList>
+      {items.map((item, idx) => (
+        <AtListItem key={idx} title={item.title} note={noteBuilder ? noteBuilder(item) : (item.tags || []).join(' ')} />
+      ))}
+    </AtList>
+  )
 
   return (
     <View className='home-page'>
-      <AtTabs current={tabIndex} tabList={tabList} onClick={handleClick}>
-        <AtTabsPane current={tabIndex} index={0}>
-          <ScrollView scrollY style={{ height: '100vh' }}>
-            {loading ? <AtActivityIndicator mode='center' content='加载中' /> : (
-              <View>
-                <Text style={{ fontWeight: 'bold' }}>最新分享</Text>
-                {renderListItems(posts.slice(0, 5), 'post')}
-                <Text style={{ fontWeight: 'bold' }}>热门问答</Text>
-                {renderListItems(questions.slice(0, 5), 'question')}
-                <Text style={{ fontWeight: 'bold' }}>精选职位</Text>
-                {renderListItems(jobs.slice(0, 5), 'job')}
-              </View>
-            )}
-          </ScrollView>
-        </AtTabsPane>
-        {/* 其余 TabPane 如需启用时可仿照下方写法 */}
-        {/* <AtTabsPane current={tabIndex} index={1}>
-          <ScrollView scrollY style={{ height: '100vh' }}>
-            {loading ? <AtActivityIndicator mode='center' content='加载中' /> : renderListItems(posts, 'post')}
-          </ScrollView>
-        </AtTabsPane>
-        <AtTabsPane current={tabIndex} index={2}>
-          <ScrollView scrollY style={{ height: '100vh' }}>
-            {loading ? <AtActivityIndicator mode='center' content='加载中' /> : renderListItems(questions, 'question')}
-          </ScrollView>
-        </AtTabsPane>
-        <AtTabsPane current={tabIndex} index={3}>
-          <ScrollView scrollY style={{ height: '100vh' }}>
-            {loading ? <AtActivityIndicator mode='center' content='加载中' /> : renderListItems(jobs, 'job')}
-          </ScrollView>
-        </AtTabsPane> */}
-      </AtTabs>
+      <View className='hero'>
+        <View className='hero__content'>
+          <Text className='hero__title'>专为你而建的社区</Text>
+          <Text className='hero__sub'>专科毕业、35岁以上，互助成长</Text>
+        </View>
+      </View>
+
+      <View className='grid-wrapper'>
+        <AtGrid hasBorder={false} columnNum={3} data={homeGrid} />
+      </View>
+
+      {/* 自定义分段切换，贴合设计稿（Taro 小程序可用） */}
+      <View className='seg-tabs'>
+        {tabList.map((t, i) => (
+          <View
+            key={t.title}
+            className={`seg-tabs__item ${tabIndex === i ? 'seg-tabs__item--active' : ''}`}
+            onClick={() => handleClick(i)}
+          >
+            <Text className='seg-tabs__text'>{t.title}</Text>
+          </View>
+        ))}
+      </View>
+
+      <ScrollView scrollY style={{ height: '100vh' }}>
+        {tabIndex === 0 && (
+          <View>
+            <SectionTitle text='热门分享' />
+            {renderListItems(posts)}
+            <SectionTitle text='精选职位' />
+            {renderListItems(jobs, (j) => `${j.company} | ${j.city} | ${j.salary} | ${(j.tags || []).join(' / ')}`)}
+            <SectionTitle text='热门问答' />
+            {renderListItems(questions)}
+          </View>
+        )}
+        {tabIndex === 1 && (
+          <View>
+            {renderListItems(posts)}
+          </View>
+        )}
+        {tabIndex === 2 && (
+          <View>
+            {renderListItems(jobs, (j) => `${j.company} | ${j.city} | ${j.salary} | ${(j.tags || []).join(' / ')}`)}
+          </View>
+        )}
+        {tabIndex === 3 && (
+          <View>
+            {renderListItems(questions)}
+          </View>
+        )}
+      </ScrollView>
     </View>
   )
 }

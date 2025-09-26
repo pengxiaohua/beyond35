@@ -57,3 +57,712 @@ t=2025-09-11T17:37:33+0800 lvl=info msg="join connections" obj=join id=ac8f7ed36
 t=2025-09-11T17:37:54+0800 lvl=info msg="join connections" obj=join id=88904d4904f5 l=[::1]:3002 r=43.224.64.246:55980
 t=2025-09-11T17:37:54+0800 lvl=info msg="join connections" obj=join id=84d00eef00d2 l=[::1]:3002 r=43.224.64.246:55980
 t=2025-09-11T17:37:54+0800 lvl=info msg="join connections" obj=join id=f1b1b21ac8e0 l=[::1]:3002 r=43.224.64.246:55980
+t=2025-09-11T17:58:46+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=37551cd9a51d clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T17:58:46+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-11T17:58:47+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T17:58:47+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T18:02:21+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=2bc7636cb0da clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T18:02:21+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-11T18:02:21+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T18:02:21+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T18:16:54+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:54540->54.64.15.12:443: read: connection reset by peer"
+t=2025-09-11T18:16:55+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T18:16:55+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T18:17:08+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=542735659d29 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T18:31:48+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:54853->57.180.103.55:443: read: connection reset by peer"
+t=2025-09-11T18:31:49+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T18:31:49+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T18:32:03+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=ccffb788b1e0 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T18:38:45+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:62168->54.64.15.12:443: read: connection reset by peer"
+t=2025-09-11T18:38:46+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T18:38:46+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T18:38:59+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=459b8915a1f0 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T18:57:20+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:62796->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-11T18:57:21+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T18:57:21+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T18:57:35+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=d3a4610fe650 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T19:45:25+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:54071->54.64.15.12:443: read: connection reset by peer"
+t=2025-09-11T19:45:25+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T19:45:25+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T19:45:40+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=047fd842f896 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T20:05:43+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:57080->54.64.15.12:443: read: connection reset by peer"
+t=2025-09-11T20:05:43+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T20:05:43+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T20:05:58+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=42c1fcec9403 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T20:22:31+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:59454->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-11T20:22:32+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T20:22:32+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T20:22:46+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=1ba4aad464ff clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T20:40:13+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:60094->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-11T20:40:14+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T20:40:14+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T20:40:28+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=ef8ec476868b clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T20:56:13+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:60723->54.64.15.12:443: read: connection reset by peer"
+t=2025-09-11T20:56:14+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T20:56:14+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T20:56:28+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=f4c43758c3f0 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T21:13:01+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:61530->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-11T21:13:01+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T21:13:01+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T21:13:16+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=22244b5e5a1e clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T21:28:51+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:62006->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-11T21:28:52+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T21:28:52+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T21:29:06+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=a611d44babf2 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T21:31:21+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=ec78f948811f clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T21:31:21+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-11T21:31:22+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T21:31:22+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T21:47:17+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:63478->54.64.15.12:443: read: connection reset by peer"
+t=2025-09-11T21:47:18+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T21:47:18+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T21:47:32+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=074d90b86536 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T22:04:01+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:63835->54.64.15.12:443: read: connection reset by peer"
+t=2025-09-11T22:04:02+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T22:04:02+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T22:04:16+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=0fd0f0141bfb clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T22:20:15+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:64616->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-11T22:20:15+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T22:20:15+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T22:20:30+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=d697736c78d1 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T22:35:55+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:65349->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-11T22:35:56+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T22:35:56+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T22:36:10+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=5fc8216e62dd clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T22:53:42+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:49496->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-11T22:53:42+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T22:53:42+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T22:53:56+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=175b57caf158 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T23:10:22+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:50875->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-11T23:10:23+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T23:10:23+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T23:10:37+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=c49f90e7cc5b clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T23:26:02+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:52083->57.180.103.55:443: read: connection reset by peer"
+t=2025-09-11T23:26:03+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T23:26:03+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T23:26:17+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=4c2371eb22b2 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T23:42:43+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:52645->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-11T23:42:44+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T23:42:44+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T23:42:58+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=29d9eec9ed73 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-11T23:58:43+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:53257->54.64.15.12:443: read: connection reset by peer"
+t=2025-09-11T23:58:44+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-11T23:58:44+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-11T23:58:58+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=faf1b56ec292 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T00:16:34+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:53990->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-12T00:16:37+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T00:16:37+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T00:16:49+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=046268f74515 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T00:36:27+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:55760->57.180.103.55:443: read: connection reset by peer"
+t=2025-09-12T00:36:28+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T00:36:28+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T00:36:42+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=7f1570e56a89 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T00:41:16+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=7ad1b97f01e9 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T00:41:16+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-12T00:41:17+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T00:41:17+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T00:43:57+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=8332b7b46767 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T00:43:57+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-12T00:43:59+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T00:43:59+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T00:47:50+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=1c15a2cf11b9 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T00:47:50+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-12T00:47:51+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T00:47:51+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T00:52:32+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=74384902dc63 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T00:52:32+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-12T00:52:33+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T00:52:33+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T00:54:36+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=b442cef0dbc7 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T00:54:36+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-12T00:54:37+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T00:54:37+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T01:10:07+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:60937->54.64.15.12:443: read: connection reset by peer"
+t=2025-09-12T01:10:08+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T01:10:08+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T01:10:22+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=51157564442c clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T01:26:21+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:61288->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-12T01:26:22+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T01:26:22+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T01:26:36+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=f1e81d8b15bd clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T01:43:55+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:62037->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-12T01:43:56+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T01:43:56+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T01:44:10+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=dea11781c5da clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T01:48:07+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read EOF from remote peer"
+t=2025-09-12T01:48:08+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T01:48:08+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T01:48:11+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=53a59578e453 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T02:00:41+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:63782->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-12T02:00:42+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T02:00:42+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T02:00:56+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=a5d42bc6d66d clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T02:17:10+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:64246->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-12T02:17:11+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T02:17:11+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T02:17:25+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=4e835becf94a clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T02:33:42+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:64894->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-12T02:33:43+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T02:33:43+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T02:33:57+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=c69c57dda9df clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T02:49:42+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:65453->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-12T02:49:43+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T02:49:43+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T02:49:57+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=bd584c503a44 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T03:05:53+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:49680->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-12T03:05:53+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T03:05:53+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T03:06:08+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=f1507f80283e clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T03:22:03+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:50524->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-12T03:22:03+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T03:22:03+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T03:22:17+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=7811df9b70b7 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T03:38:07+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:50962->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-12T03:38:08+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T03:38:08+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T03:38:22+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=4c83b6450291 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T03:55:13+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:51717->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-12T03:55:14+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T03:55:14+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T03:55:28+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=9f82e90e8802 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T04:12:20+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:52374->54.64.15.12:443: read: connection reset by peer"
+t=2025-09-12T04:12:21+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T04:12:21+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T04:12:35+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=3f45ae4db337 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T05:28:51+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:52839->54.64.15.12:443: read: connection reset by peer"
+t=2025-09-12T05:28:52+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T05:28:52+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T05:29:06+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=01189cd9dfbb clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T05:38:16+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:55548->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-12T05:38:16+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T05:38:16+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T05:38:30+0800 lvl=info msg="update available" obj=updater
+t=2025-09-12T05:38:31+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=e641f5f09b0a clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T05:55:29+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:55971->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-12T05:55:30+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T05:55:30+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T05:55:44+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=0d5a6265807d clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T06:12:26+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:56658->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-12T06:12:26+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T06:12:26+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T06:12:41+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=2b7f7d4b879b clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T06:28:53+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:57296->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-12T06:28:54+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T06:28:54+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T06:29:08+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=0e90abab748a clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T07:39:19+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:57924->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-12T07:39:21+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T07:39:21+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T07:39:34+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=0a1f35873407 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T07:56:01+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:59804->54.64.15.12:443: read: connection reset by peer"
+t=2025-09-12T07:56:02+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T07:56:02+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T07:56:16+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=c4760b8d1188 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T08:11:52+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:60510->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-12T08:11:53+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T08:11:53+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T08:12:07+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=1bcb97ce5cc8 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T08:13:58+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read EOF from remote peer"
+t=2025-09-12T08:13:59+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T08:13:59+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T08:14:05+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=591e17dc44ef clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T08:14:54+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read EOF from remote peer"
+t=2025-09-12T08:14:55+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T08:14:55+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T08:15:19+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=d7b3fbaf3e35 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T08:30:44+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:62255->57.180.103.55:443: read: connection reset by peer"
+t=2025-09-12T08:30:45+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T08:30:45+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T08:30:59+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=6edbe7fdcdee clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T08:40:16+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:62866->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-12T08:40:16+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T08:40:16+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T08:40:31+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=4438538658c9 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T08:57:42+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:63355->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-12T08:57:43+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T08:57:43+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T08:57:57+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=a6ad2ae770ca clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T09:43:09+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=77ddfa6ddef9 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T09:43:10+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-12T09:43:12+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T09:43:12+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T09:44:09+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read EOF from remote peer"
+t=2025-09-12T09:44:09+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T09:44:09+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T09:44:18+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=97701c84d07e clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T11:05:51+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read EOF from remote peer"
+t=2025-09-12T11:05:52+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T11:05:52+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T11:09:12+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=75ef1c43d438 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T11:09:27+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=ea200bcc2a27 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T11:09:27+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-12T11:09:29+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T11:09:29+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T11:20:55+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:53516->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-12T11:20:56+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T11:20:56+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T11:21:10+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=27c82e694846 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T11:36:18+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=57fc8305301b clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T11:36:18+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-12T11:36:20+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T11:36:20+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T11:38:24+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=0386429dab11 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T11:38:24+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-12T11:38:24+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T11:38:24+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T12:23:48+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:59731->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-12T12:23:49+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T12:23:49+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T12:24:03+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=c2395a23783e clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T12:39:29+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:53167->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-12T12:39:30+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T12:39:30+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T12:39:44+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=feaf0ba17d25 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T13:58:01+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:53550->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-12T13:58:02+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T13:58:02+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T13:58:16+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=972325ff6813 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T14:07:09+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:58451->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-12T14:07:11+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T14:07:11+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T14:07:23+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=612a37115091 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T14:14:21+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=ed46c7f0ab4f clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T14:14:21+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-12T14:14:22+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T14:14:22+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T15:14:28+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=d188a8f47d92 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T15:14:28+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-12T15:14:29+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T15:14:29+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T15:19:11+0800 lvl=info msg="update available" obj=updater
+t=2025-09-12T15:48:18+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read EOF from remote peer"
+t=2025-09-12T15:48:20+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T15:48:20+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T15:48:25+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=bdf37d253715 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T17:17:50+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read EOF from remote peer"
+t=2025-09-12T17:17:51+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T17:17:51+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T17:18:03+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=af0b3de6aab7 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T17:24:50+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=355eb7ca19c8 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T17:24:50+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-12T17:24:50+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T17:24:50+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T18:36:52+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:61641->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-12T18:36:53+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T18:36:53+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T18:37:07+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=30d26481e2af clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T18:54:00+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:64867->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-12T18:54:01+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T18:54:01+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T18:54:15+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=1fdc54ad69ec clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T19:10:17+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:49209->54.64.15.12:443: read: connection reset by peer"
+t=2025-09-12T19:10:18+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T19:10:18+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T19:10:32+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=d88540aa8c25 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T19:14:07+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=65a1b7521911 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T19:14:07+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-12T19:14:07+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T19:14:07+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T19:29:49+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:50203->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-12T19:29:50+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T19:29:50+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T19:30:04+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=98f1410c1862 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T19:46:51+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:50490->57.180.103.55:443: read: connection reset by peer"
+t=2025-09-12T19:46:51+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T19:46:51+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T19:47:06+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=cd93eb1d0950 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T19:49:17+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read EOF from remote peer"
+t=2025-09-12T19:49:18+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T19:49:18+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T19:49:28+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=503eab89bb56 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T20:06:49+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:51385->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-12T20:06:50+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T20:06:50+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T20:07:04+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=3d7e05060e93 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T21:22:30+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:51663->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-12T21:22:31+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T21:22:31+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T21:22:45+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=c1bbe48b9d19 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T21:25:08+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read EOF from remote peer"
+t=2025-09-12T21:25:09+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T21:25:09+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T21:25:17+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=024e9de8e2b9 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T21:41:57+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:56405->54.64.15.12:443: read: connection reset by peer"
+t=2025-09-12T21:41:58+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T21:41:58+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T21:42:12+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=fdc4ebaafca1 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T23:00:34+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:56751->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-12T23:00:35+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T23:00:35+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T23:00:48+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=50206b535c06 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T23:17:33+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:61324->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-12T23:17:35+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T23:17:35+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T23:17:48+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=14d796e40996 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T23:34:42+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:61793->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-12T23:34:43+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T23:34:43+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T23:34:57+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=438dd359f828 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-12T23:52:04+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:62261->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-12T23:52:05+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-12T23:52:05+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-12T23:52:19+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=4edfcb0c28e7 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T00:08:10+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:62771->57.180.103.55:443: read: connection reset by peer"
+t=2025-09-13T00:08:11+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T00:08:11+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T00:08:26+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=bafeca24d33b clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T00:25:38+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:63054->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-13T00:25:39+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T00:25:39+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T00:25:53+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=8a7346af3a13 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T00:42:42+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:63536->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-13T00:42:43+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T00:42:43+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T00:42:57+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=e1ab0d07bde7 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T00:58:43+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:64042->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-13T00:58:45+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T00:58:45+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T00:58:58+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=9b1fc8ed9b68 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T01:14:40+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:64522->57.180.103.55:443: read: connection reset by peer"
+t=2025-09-13T01:14:41+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T01:14:41+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T01:14:55+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=d7e23f3af2b6 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T01:16:51+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=7e0e0e956609 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T01:16:51+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-13T01:16:52+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T01:16:52+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T01:34:14+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:65345->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-13T01:34:15+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T01:34:15+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T01:34:29+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=ee7b2b9a8add clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T01:50:26+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:65524->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-13T01:50:27+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T01:50:27+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T01:50:41+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=19e198d522a2 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T02:09:08+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:49600->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-13T02:09:10+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T02:09:10+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T02:09:23+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=fec8a159a615 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T02:24:50+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:50235->52.8.220.142:443: read: connection reset by peer"
+t=2025-09-13T02:24:52+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T02:24:52+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T02:25:14+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=a63641d31263 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T02:41:22+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:50555->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-13T02:41:23+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T02:41:23+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T02:41:37+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=2508903e7d3c clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T02:57:57+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:50968->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-13T02:57:58+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T02:57:58+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T02:58:12+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=522f9773134e clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T03:14:14+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:51441->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-13T03:14:15+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T03:14:15+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T03:14:17+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=667a43d0fd6c clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T03:31:14+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:52128->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-13T03:31:15+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T03:31:15+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T03:31:29+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=8d5ba6e06e96 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T03:48:14+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:52341->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-13T03:48:15+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T03:48:15+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T03:48:29+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=b4afeb111010 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T04:06:26+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:52820->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-13T04:06:27+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T04:06:27+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T04:06:41+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=3956846ecbff clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T04:24:42+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:53909->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-13T04:24:42+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T04:24:42+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T04:24:57+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=f1d3e665bc6e clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T04:42:58+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:55166->57.180.103.55:443: read: connection reset by peer"
+t=2025-09-13T04:42:59+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T04:42:59+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T04:43:13+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=adb3447581ec clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T04:59:36+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:55451->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-13T04:59:36+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T04:59:36+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T04:59:51+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=346e555649d4 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T05:23:30+0800 lvl=info msg="update available" obj=updater
+t=2025-09-13T06:07:43+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=8aada04a7512 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T06:07:43+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-13T06:07:44+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T06:07:44+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T06:11:48+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=b6b81a4ff27d clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T06:11:48+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-13T06:11:49+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T06:11:49+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T06:29:30+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:61007->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-13T06:29:31+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T06:29:31+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T06:29:45+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=07e8297e1841 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T06:46:46+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:61245->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-13T06:46:48+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T06:46:48+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T06:47:01+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=d570faaf2ce2 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T08:03:49+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:61723->50.18.185.122:443: read: connection reset by peer"
+t=2025-09-13T08:03:50+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T08:03:50+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T08:04:04+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=64cb637a532f clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T08:08:36+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=9decba01d030 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T08:08:36+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-13T08:08:37+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T08:08:37+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T08:24:15+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:49728->57.180.103.55:443: read: connection reset by peer"
+t=2025-09-13T08:24:16+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T08:24:16+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T08:24:30+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=777a7415156f clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T08:26:44+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=99c5b6a68539 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T08:26:44+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-13T08:26:44+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T08:26:44+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T08:44:05+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:50434->54.64.15.12:443: read: connection reset by peer"
+t=2025-09-13T08:44:06+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T08:44:06+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T08:44:20+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=2065ed3767fd clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T10:01:59+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:50642->57.180.103.55:443: read: connection reset by peer"
+t=2025-09-13T10:02:00+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T10:02:00+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T10:02:14+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=832888e8b33f clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T11:09:30+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:54172->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-13T11:09:31+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T11:09:31+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T11:09:45+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=49f3b4f292eb clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T12:14:35+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=e429f13acf37 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T12:14:35+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-13T12:14:37+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T12:14:37+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T12:30:16+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:61411->57.180.103.55:443: read: connection reset by peer"
+t=2025-09-13T12:30:17+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T12:30:17+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T12:30:32+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=1c66d4619635 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T12:47:23+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:61666->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-13T12:47:24+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T12:47:24+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T12:47:38+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=be786f59d39e clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T13:49:24+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=505f62cdda6d clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T13:49:24+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-13T13:49:25+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T13:49:25+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T13:59:17+0800 lvl=info msg="update available" obj=updater
+t=2025-09-13T16:05:03+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:49842->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-13T16:05:04+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T16:05:04+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T16:05:18+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=0ad9a66cf192 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T16:10:31+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:56946->57.180.103.55:443: read: connection reset by peer"
+t=2025-09-13T16:10:32+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T16:10:32+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T16:10:46+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=ac4a84270b43 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T16:26:28+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:57311->57.180.103.55:443: read: connection reset by peer"
+t=2025-09-13T16:26:29+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T16:26:29+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T16:26:43+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=dbd5df509149 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T16:42:39+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:57569->54.64.15.12:443: read: connection reset by peer"
+t=2025-09-13T16:42:40+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T16:42:40+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T16:42:54+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=7c4cae4e67cd clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T16:59:02+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:58158->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-13T16:59:03+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T16:59:03+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T16:59:18+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=d42bd282b37c clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T18:11:30+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:58587->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-13T18:11:30+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T18:11:30+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T18:11:45+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=941c7281e28c clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T18:20:18+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:62504->57.180.103.55:443: read: connection reset by peer"
+t=2025-09-13T18:20:19+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T18:20:19+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T18:20:33+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=13c1a36005c7 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T18:37:42+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:62781->57.180.103.55:443: read: connection reset by peer"
+t=2025-09-13T18:37:42+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T18:37:42+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T18:37:57+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=f0217f36219a clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T18:53:47+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:63208->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-13T18:53:48+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T18:53:48+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T18:54:02+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=f90607132aab clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T19:10:08+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:63670->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-13T19:10:09+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T19:10:09+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T19:10:23+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=6ac0fe963cbc clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T20:26:59+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:64077->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-13T20:27:01+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T20:27:01+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T20:27:14+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=34a722eaa8e2 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T21:44:36+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:51263->3.20.27.198:443: read: connection reset by peer"
+t=2025-09-13T21:44:37+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T21:44:37+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T21:44:51+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=7d982cc1e816 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T22:45:20+0800 lvl=info msg="update available" obj=updater
+t=2025-09-13T23:02:18+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:55675->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-13T23:02:19+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T23:02:19+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T23:02:33+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=2e55bb726a06 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T23:20:03+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:59743->54.64.15.12:443: read: connection reset by peer"
+t=2025-09-13T23:20:04+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T23:20:04+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T23:20:18+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=068f34688040 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T23:39:18+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:60208->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-13T23:39:19+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T23:39:19+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T23:39:35+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=af0f80897d71 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-13T23:58:21+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:60967->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-13T23:58:21+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-13T23:58:21+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-13T23:58:36+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=b7cf96cf9da1 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T00:17:09+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:62144->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-14T00:17:09+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T00:17:09+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T00:17:24+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=1f789b5e6ea2 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T01:32:51+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:63301->54.64.15.12:443: read: connection reset by peer"
+t=2025-09-14T01:32:52+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T01:32:52+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T01:33:06+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=342d9a894f24 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T01:49:20+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:50391->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-14T01:49:21+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T01:49:21+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T01:49:35+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=4163b2a25ae4 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T02:55:49+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:50853->57.180.103.55:443: read: connection reset by peer"
+t=2025-09-14T02:55:50+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T02:55:50+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T02:56:04+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=9882974935c0 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T04:12:38+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:54410->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-14T04:12:39+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T04:12:39+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T04:12:53+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=98291b770ea6 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T05:27:59+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:58323->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-14T05:28:00+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T05:28:00+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T05:28:14+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=bda008c2c099 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T05:28:59+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read EOF from remote peer"
+t=2025-09-14T05:28:59+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T05:28:59+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T05:29:13+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=32fee35ca9cf clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T06:45:57+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:62007->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-14T06:45:58+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T06:45:58+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T06:46:12+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=f88114df3a98 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T07:31:54+0800 lvl=info msg="update available" obj=updater
+t=2025-09-14T08:03:08+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:49426->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-14T08:03:09+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T08:03:09+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T08:03:23+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=65e35c44c58c clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T09:18:32+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:52940->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-14T09:18:33+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T09:18:33+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T09:18:47+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=ca08a9584297 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T10:34:21+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:56375->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-14T10:34:21+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T10:34:21+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T10:34:36+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=7819748b279a clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T11:49:07+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:60199->54.64.15.12:443: read: connection reset by peer"
+t=2025-09-14T11:49:07+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T11:49:07+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T11:49:22+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=b8c983ef78ed clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T14:05:21+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:63865->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-14T14:05:22+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T14:05:22+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T14:05:36+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=75072777b378 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T14:48:44+0800 lvl=info msg="update available" obj=updater
+t=2025-09-14T15:22:09+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:54730->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-14T15:22:10+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T15:22:10+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T15:22:25+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=78e3ee0eb03d clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T16:24:08+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:58566->57.180.103.55:443: read: connection reset by peer"
+t=2025-09-14T16:24:09+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T16:24:09+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T16:24:23+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=751d9b396f2d clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T16:41:12+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:62084->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-14T16:41:13+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T16:41:13+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T16:41:27+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=76007d30ba01 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T17:50:07+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:62540->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-14T17:50:08+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T17:50:08+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T17:50:22+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=65715123c06b clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T18:06:29+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:49606->3.113.109.144:443: read: connection reset by peer"
+t=2025-09-14T18:06:30+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T18:06:30+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T18:06:44+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=3dadcec2da44 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T18:12:15+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=3ffe834ff7fb clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T18:12:15+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-14T18:12:16+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T18:12:16+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T18:15:56+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=f3ba7dcff4a2 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T18:15:56+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-14T18:15:57+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T18:15:57+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T18:18:34+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=466b85c244db clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T18:18:34+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-14T18:18:36+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T18:18:36+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T19:35:05+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:51313->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-14T19:35:06+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T19:35:06+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T19:35:20+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=cc5c40d3468a clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T20:52:43+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:54814->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-14T20:52:44+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T20:52:44+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T20:52:58+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=79061b6fdbdc clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T22:29:09+0800 lvl=info msg="update available" obj=updater
+t=2025-09-14T22:55:01+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=4694bfc52f65 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T22:55:01+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-14T22:55:02+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T22:55:02+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T23:10:55+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:52329->54.64.15.12:443: read: connection reset by peer"
+t=2025-09-14T23:10:56+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T23:10:56+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T23:11:10+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=1749eec96fc0 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T23:26:46+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:52504->3.113.222.51:443: read: connection reset by peer"
+t=2025-09-14T23:26:47+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T23:26:47+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T23:27:01+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=e25c54539475 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T23:29:35+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:52983->57.180.103.55:443: read: connection reset by peer"
+t=2025-09-14T23:29:35+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T23:29:35+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T23:29:50+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=b28d8dbda9c0 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-14T23:47:31+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:53370->57.180.103.55:443: read: connection reset by peer"
+t=2025-09-14T23:47:31+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-14T23:47:31+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-14T23:47:46+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=ae2efa0eb81b clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-15T00:03:31+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:53656->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-15T00:03:32+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-15T00:03:32+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-15T00:03:46+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=e49a31b076a8 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-15T00:20:35+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:54240->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-15T00:20:36+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-15T00:20:36+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-15T00:20:50+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=0f1a34b58710 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-15T00:39:06+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:54634->54.64.15.12:443: read: connection reset by peer"
+t=2025-09-15T00:39:07+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-15T00:39:07+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-15T00:39:21+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=e9f412f4bf40 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-15T02:59:44+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:55967->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-15T02:59:45+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-15T02:59:45+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-15T02:59:59+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=5ed4be7d95fd clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-15T04:15:02+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:64372->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-15T04:15:03+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-15T04:15:03+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-15T04:15:17+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=9829c00dcf47 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-15T05:19:07+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=235ed7ae4837 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-15T05:19:07+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-15T05:19:08+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-15T05:19:08+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-15T06:36:48+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:54980->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-15T06:36:49+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-15T06:36:49+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-15T06:37:03+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=224c181e5f5f clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-15T06:39:01+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=b6e425123f2c clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-15T06:39:01+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-15T06:39:02+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-15T06:39:02+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-15T06:57:26+0800 lvl=info msg="update available" obj=updater
+t=2025-09-15T07:42:57+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=c48652433980 clientid=ab92c39a014e6fe01898ff2ecd861027
+t=2025-09-15T07:42:57+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="session closed"
+t=2025-09-15T07:42:58+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-15T07:42:58+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-15T08:57:38+0800 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=c3036bc981a0 err="read tcp 10.210.15.131:63021->35.72.218.34:443: read: connection reset by peer"
+t=2025-09-15T08:57:39+0800 lvl=info msg="client session established" obj=tunnels.session
+t=2025-09-15T08:57:39+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-09-15T08:57:53+0800 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=e1605723acae clientid=ab92c39a014e6fe01898ff2ecd861027
