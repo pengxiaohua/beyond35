@@ -1,6 +1,6 @@
 import { useState, useCallback, useMemo } from 'react'
-import { View, Text, ScrollView } from '@tarojs/components'
-import { AtList, AtListItem, AtGrid } from 'taro-ui'
+import { View, Text, ScrollView, Image } from '@tarojs/components'
+import { AtList, AtListItem } from 'taro-ui'
 import Taro, { usePullDownRefresh } from '@tarojs/taro'
 
 import 'taro-ui/dist/style/components/list.scss'
@@ -13,6 +13,7 @@ import home03 from '../../assets/images/home-03.png'
 import home04 from '../../assets/images/home-04.png'
 import home05 from '../../assets/images/home-05.png'
 import home06 from '../../assets/images/home-06.png'
+import homeCommunity from '../../assets/images/home-community.png'
 
 const tabList = [
   { title: '推荐' },
@@ -85,13 +86,23 @@ function Index () {
     <View className='home-page'>
       <View className='hero'>
         <View className='hero__content'>
-          <Text className='hero__title'>专为你而建的社区</Text>
-          <Text className='hero__sub'>专科毕业、35岁以上，互助成长</Text>
+          <View className='hero__title'>专为你而建的社区</View>
+          <View className='hero__sub'>专科毕业·35岁以上·互助成长</View>
+        </View>
+        <View className='hero__icon'>
+          <Image src={homeCommunity} className='hero__icon-image' />
         </View>
       </View>
 
       <View className='grid-wrapper'>
-        <AtGrid hasBorder={false} columnNum={3} data={homeGrid} />
+        <View className='custom-grid'>
+          {homeGrid.map((item, index) => (
+            <View key={index} className='grid-item'>
+              <Image src={item.image} className='grid-image' />
+              <Text className='grid-text'>{item.value}</Text>
+            </View>
+          ))}
+        </View>
       </View>
 
       {/* 自定义分段切换，贴合设计稿（Taro 小程序可用） */}
