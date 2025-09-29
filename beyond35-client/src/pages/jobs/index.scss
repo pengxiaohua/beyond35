@@ -1,36 +1,5 @@
-.page-padding {
-  padding: 12px;
+.jobs-page {
+  &__list {
+    padding: 24px;
+  }
 }
-
-.tag-row {
-  display: flex;
-  gap: 8px;
-  flex-wrap: wrap;
-  margin: 4px 0 8px;
-}
-
-.job-card__title {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-}
-
-.job-card__name {
-  font-weight: 700;
-}
-
-.job-card__salary {
-  color: #ff5e3a;
-}
-
-.job-card__meta {
-  color: #666;
-  font-size: 12px;
-  margin-top: 6px;
-}
-
-.job-card__tags {
-  margin-top: 8px;
-}
-
-

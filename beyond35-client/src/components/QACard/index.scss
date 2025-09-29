@@ -1,0 +1,117 @@
+.qa-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 36px;
+  margin-bottom: 16px;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+  border: 1px solid #f3f4f6;
+}
+
+.qa-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.qa-card__left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.qa-card__status {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.qa-card__status--green {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.qa-card__status--orange {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.qa-card__bounty {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #fee2e2;
+  color: #b91c1c;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.qa-card__title {
+  font-size: 30px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 16px;
+}
+
+.qa-card__content {
+  font-size: 26px;
+  color: #4b5563;
+  margin-bottom: 24px;
+}
+
+.qa-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.qa-card__tag {
+  padding: 6px 10px;
+  background: #eff6ff;
+  color: #2563eb;
+  border-radius: 10px;
+  font-size: 22px;
+}
+
+.qa-card__footer {
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.qa-card__author {
+  display: flex;
+  align-items: center;
+}
+
+.qa-card__avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.qa-card__author-text {
+  font-size: 22px;
+  color: #6b7280;
+}
+
+.qa-card__stats {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.qa-card__stat {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.qa-card__stat-text {
+  font-size: 22px;
+  color: #6b7280;
+}
+
+

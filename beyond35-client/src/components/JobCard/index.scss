@@ -1,0 +1,138 @@
+.job-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 36px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  border: 1px solid #f3f4f6;
+}
+
+.job-card__header {
+  margin-bottom: 12px;
+}
+
+.job-card__title {
+  font-size: 32px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.job-card__company {
+  display: flex;
+  align-items: center;
+  font-size: 26px;
+  color: #4b5563;
+}
+
+.job-card__dot {
+  margin: 0 8px;
+}
+
+.job-card__salary {
+  margin-bottom: 12px;
+}
+
+.job-card__salary-text {
+  color: #dc2626;
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.job-card__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.job-card__chip {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.job-card__chip--blue {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.job-card__chip--green {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.job-card__chip--purple {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+
+.job-card__chip--orange {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.job-card__skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.job-card__skill {
+  padding: 6px 10px;
+  background: #f3f4f6;
+  color: #374151;
+  font-size: 22px;
+  border-radius: 10px;
+}
+
+.job-card__skill--more {
+  color: #6b7280;
+}
+
+.job-card__desc {
+  font-size: 26px;
+  color: #4b5563;
+}
+
+.job-card__footer {
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.job-card__time {
+  font-size: 22px;
+  color: #6b7280;
+}
+
+.job-card__actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.job-card__action {
+  display: flex;
+  align-items: center;
+}
+
+.job-card__action-text {
+  margin-left: 6px;
+  color: #6b7280;
+  font-size: 22px;
+}
+
+.job-card__apply-btn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+

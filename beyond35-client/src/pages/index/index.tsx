@@ -1,11 +1,14 @@
 import { useState, useCallback, useMemo } from 'react'
-import { View, Text, ScrollView, Image } from '@tarojs/components'
-import { AtList, AtListItem } from 'taro-ui'
+import { View, Text, Image } from '@tarojs/components'
+// import of list components removed; using custom cards instead
 import Taro, { usePullDownRefresh } from '@tarojs/taro'
 
 import 'taro-ui/dist/style/components/list.scss'
 import 'taro-ui/dist/style/components/grid.scss'
 import './index.scss'
+import PostCard from '../../components/PostCard'
+import QACard, { Question } from '../../components/QACard'
+import JobCard from '../../components/JobCard'
 
 import home01 from '../../assets/images/home-01.png'
 import home02 from '../../assets/images/home-02.png'
@@ -32,15 +35,42 @@ const homeGrid = [
 ]
 
 const FAKE_POSTS = [
-  { title: '35岁转行前端开发，终于拿到心仪 offer！', tags: ['#前端开发', '#转行经验', '#面试技巧'] },
-  { title: '专科生如何在技术面试中脱颖而出？', tags: ['#专科学历', '#面试技巧'] },
-  { title: '副业小程序开发，月入稳定5000+', tags: ['#小程序开发', '#副业收入'] }
+  {
+    userName: '张程序',
+    badge: '转型',
+    time: '2小时前',
+    title: '35岁转行前端开发，终于拿到心仪 offer！',
+    excerpt: '经历了3个月的学习和求职，从传统行业转到互联网，分享一下我的经验…',
+    tags: ['#前端开发', '#转行经验', '#面试技巧'],
+    likes: 128,
+    comments: 45
+  },
+  {
+    userName: '匿名用户',
+    badge: '求职',
+    time: '5小时前',
+    title: '专科学历也能进大厂？我的亲身经历',
+    excerpt: '没有本科学历，通过自学和项目积累，最终成功进入知名互联网公司…',
+    tags: ['#专科学历', '#大厂面试', '#自学路径'],
+    likes: 89,
+    comments: 32
+  },
+  {
+    userName: '阿布',
+    badge: '副业',
+    time: '1天前',
+    title: '副业小程序开发，月入稳定5000+',
+    excerpt: '分享下我做小程序外包的流程、报价与避坑指南…',
+    tags: ['#小程序开发', '#副业收入'],
+    likes: 76,
+    comments: 18
+  }
 ]
 
 const FAKE_JOBS = [
-  { title: 'React前端开发工程师', company: '北京创新科技', city: '北京', salary: '15K-25K', tags: ['专科友好', '35+友好'] },
-  { title: 'Java后端开发（兼职）', company: '上海创新科技', city: '上海', salary: '8K-12K', tags: ['35+友好', '远程', '兼职/副业'] },
-  { title: '全栈开发工程师（远程+兼职）', company: '深圳互联', city: '远程', salary: '8K-15K', tags: ['专科友好', '远程'] }
+  { id: '1', title: 'React前端开发工程师', company: '北京创新科技', city: '北京', salary: '15K-25K', tags: ['React', 'TypeScript', 'Taro'], isFriendlyForJuniorCollege: true, isFriendlyFor35Plus: true, description: '负责小程序与H5前端开发，组件化与性能优化', publishTime: '2小时前' },
+  { id: '2', title: 'Java后端开发（兼职）', company: '上海创新科技', city: '上海', salary: '8K-12K', tags: ['Java', 'Spring', 'MySQL'], isFriendlyFor35Plus: true, isRemote: true, isPartTime: true, description: '参与后端接口开发与维护，支持弹性时间', publishTime: '5小时前' },
+  { id: '3', title: '全栈开发工程师（远程+兼职）', company: '深圳互联', city: '远程', salary: '8K-15K', tags: ['Node.js', 'React', 'Prisma'], isFriendlyForJuniorCollege: true, isRemote: true, description: '负责前后端功能开发与对接', publishTime: '昨天' }
 ]
 
 const FAKE_QUESTIONS = [
@@ -49,7 +79,7 @@ const FAKE_QUESTIONS = [
   { title: '转行前端开发需要学习哪些技术栈？', tags: ['#前端开发', '#学习路径'] }
 ]
 
-function SectionTitle (props: { text: string }) {
+function SectionTitle(props: { text: string }) {
   return (
     <View className='section-title'>
       <Text className='section-title__bar' />
@@ -58,7 +88,7 @@ function SectionTitle (props: { text: string }) {
   )
 }
 
-function Index () {
+function Index() {
   const [tabIndex, setTabIndex] = useState(0)
 
   const posts = useMemo(() => FAKE_POSTS, [])
@@ -74,12 +104,45 @@ function Index () {
 
   const handleClick = useCallback((idx: number) => setTabIndex(idx), [])
 
-  const renderListItems = (items: any[], noteBuilder?: (item: any) => string) => (
-    <AtList>
-      {items.map((item, idx) => (
-        <AtListItem key={idx} title={item.title} note={noteBuilder ? noteBuilder(item) : (item.tags || []).join(' ')} />
+  // 旧的列表渲染已被组件化替代
+
+  const renderPostCards = (items: any[]) => (
+    <View>
+      {items.map((p, idx) => (
+        <PostCard key={idx} post={p} />
       ))}
-    </AtList>
+    </View>
+  )
+
+  const renderQACards = (items: Question[]) => (
+    <View>
+      {items.map((q) => (
+        <QACard key={q.id} question={q} />
+      ))}
+    </View>
+  )
+  const renderJobCards = (items: any[]) => (
+    <View>
+      {items.map((j, idx) => (
+        <JobCard
+          key={j.id || idx}
+          job={{
+            id: j.id || String(idx),
+            title: j.title,
+            company: j.company,
+            location: j.city,
+            salary: j.salary,
+            tags: j.tags || [],
+            description: j.description || '',
+            publishTime: j.publishTime || '',
+            isRemote: j.isRemote,
+            isPartTime: j.isPartTime,
+            isFriendlyFor35Plus: j.isFriendlyFor35Plus,
+            isFriendlyForJuniorCollege: j.isFriendlyForJuniorCollege
+          }}
+        />
+      ))}
+    </View>
   )
 
   return (
@@ -118,33 +181,33 @@ function Index () {
         ))}
       </View>
 
-      <ScrollView scrollY style={{ height: '100vh' }}>
+      <View>
         {tabIndex === 0 && (
           <View>
             <SectionTitle text='热门分享' />
-            {renderListItems(posts)}
+            {renderPostCards(posts)}
             <SectionTitle text='精选职位' />
-            {renderListItems(jobs, (j) => `${j.company} | ${j.city} | ${j.salary} | ${(j.tags || []).join(' / ')}`)}
+            {renderJobCards(jobs)}
             <SectionTitle text='热门问答' />
-            {renderListItems(questions)}
+            {renderQACards(questions as any)}
           </View>
         )}
         {tabIndex === 1 && (
           <View>
-            {renderListItems(posts)}
+            {renderPostCards(posts)}
           </View>
         )}
         {tabIndex === 2 && (
           <View>
-            {renderListItems(jobs, (j) => `${j.company} | ${j.city} | ${j.salary} | ${(j.tags || []).join(' / ')}`)}
+            {renderJobCards(jobs)}
           </View>
         )}
         {tabIndex === 3 && (
           <View>
-            {renderListItems(questions)}
+            {renderQACards(questions as any)}
           </View>
         )}
-      </ScrollView>
+      </View>
     </View>
   )
 }
